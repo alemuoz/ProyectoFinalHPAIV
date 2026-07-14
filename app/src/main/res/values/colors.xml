@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="centinela_green">#2E9E6B</color>
+    <color name="centinela_green_dark">#1F7A52</color>
+    <color name="centinela_green_light">#E8F5EF</color>
+    <color name="centinela_green_surface">#F0FAF5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_800">#424242</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B6B6B</color>
+
+    <!-- Badges de estado -->
+    <color name="estado_activo_bg">#E8F5EF</color>
+    <color name="estado_activo_text">#1F7A52</color>
+    <color name="estado_inactivo_bg">#F5F5F5</color>
+    <color name="estado_inactivo_text">#757575</color>
+    <color name="estado_nuevo_bg">#E3F2FD</color>
+    <color name="estado_nuevo_text">#1565C0</color>
+</resources>
